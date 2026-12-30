@@ -11,5 +11,14 @@
     --borderRadius: 10px;
     --borderInput: hsla(0, 0%, 0%, 0.8);
     --backgroundColorButton: hsl(0, 100%, 60%);
-    
+
+}
+body{
+    background-color: var(--bodyBackgroundColor);
+}
+.wrapper{
+    background-color: var(--mainColor);
+    box-shadow: var(--boxShadow);
+    width: 28vw;
+    margin: 0 auto;
 }
