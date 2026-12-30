@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --fontFamily: Arial, sans-serif;
+    --bodyBackgroundColor: hsl(0, 0%, 95%);
+    --h1Color: hsl(223, 100%, 64%);
+    --mainColor: hsl(0, 0%, 100%);
+    --boxShadow: 5px 5px 15px hsla(0, 0%, 0%, 0.3);
+    --borderRadius: 10px;
+    --borderInput: hsla(0, 0%, 0%, 0.8);
+    --backgroundColorButton: hsl(0, 100%, 60%);
+    
+}
